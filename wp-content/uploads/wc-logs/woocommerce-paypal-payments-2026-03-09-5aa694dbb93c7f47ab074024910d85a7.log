@@ -1,0 +1,66 @@
+2026-03-09T20:32:34+00:00 DEBUG #4825 - [New Request] GET /MyShop/wp-admin/admin.php
+2026-03-09T20:32:34+00:00 DEBUG #4825 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-03-09T20:32:34+00:00 WARNING #4825 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-03-09T20:32:38+00:00 DEBUG #3745 - [New Request] GET /MyShop/wp-json/wc/v3/wc_paypal/webhooks
+2026-03-09T20:32:38+00:00 DEBUG #3745 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-03-09T20:32:39+00:00 DEBUG #7071 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/login_link
+2026-03-09T20:32:39+00:00 DEBUG #7071 - Loaded onboarding URL from cache: production-express_checkout-
+2026-03-09T20:32:39+00:00 INFO #7071 - Using cached onboarding URL for: production-express_checkout-
+2026-03-09T20:32:44+00:00 DEBUG #2471 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/login_link
+2026-03-09T20:32:44+00:00 DEBUG #2471 - Loaded onboarding URL from cache: production-express_checkout-
+2026-03-09T20:32:44+00:00 INFO #2471 - Using cached onboarding URL for: production-express_checkout-
+2026-03-09T20:32:44+00:00 DEBUG #8641 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/login_link
+2026-03-09T20:32:44+00:00 DEBUG #8641 - Loaded onboarding URL from cache: production-express_checkout-
+2026-03-09T20:32:44+00:00 INFO #8641 - Using cached onboarding URL for: production-express_checkout-
+2026-03-09T20:34:02+00:00 DEBUG #2348 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-03-09T20:34:02+00:00 INFO #2348 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAA_zN92hhJaQqtJy0GAp4Sk9Bd1c_m1ulYS2PxgVX7sStPK-lB84Rt0BdLIUIkVBkAHfD4BNsnIuRl4xk","auth_code":"C21AAOyGposuGOhhsGtmjbJ9z28juLsINf0jz8MEvdFMRUYJor1q6dhLbuAiPl8T9PPxYYjTHrJ3z97jiMOGUk2TclT-CTn-g","use_sandbox":false}
+2026-03-09T20:35:56+00:00 DEBUG #2183 - [New Request] GET /MyShop/wp-json/wc/v3/wc_paypal/webhooks
+2026-03-09T20:35:56+00:00 DEBUG #2183 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-03-09T20:35:58+00:00 DEBUG #6528 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/login_link
+2026-03-09T20:35:58+00:00 DEBUG #6528 - Loaded onboarding URL from cache: production-express_checkout-
+2026-03-09T20:35:58+00:00 INFO #6528 - Using cached onboarding URL for: production-express_checkout-
+2026-03-09T20:36:01+00:00 DEBUG #3669 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/login_link
+2026-03-09T20:36:01+00:00 DEBUG #3669 - Loaded onboarding URL from cache: production-express_checkout-
+2026-03-09T20:36:01+00:00 INFO #3669 - Using cached onboarding URL for: production-express_checkout-
+2026-03-09T20:36:01+00:00 DEBUG #1020 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/login_link
+2026-03-09T20:36:01+00:00 DEBUG #1020 - Loaded onboarding URL from cache: production-express_checkout-
+2026-03-09T20:36:01+00:00 INFO #1020 - Using cached onboarding URL for: production-express_checkout-
+2026-03-09T20:36:37+00:00 DEBUG #5355 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-03-09T20:36:37+00:00 INFO #5355 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAAhOJrxfoeAMbh3NjpjYQhPGs7Zq--NFqhbn5bu4IRL3Ml0dHEgT4NbtX6Wb-Ty6-aLm_m4mriEIW5AFg","auth_code":"C21AAMumgulrKQKEVke4OF0_Zq34c4TfSM96nBGwbNAMhDbgF4xwmEbL6dsT9MwHGXJq2dwtiASho4KIuXIPX4C9Z82yaMZ1w","use_sandbox":false}
+2026-03-09T20:39:22+00:00 DEBUG #8530 - [New Request] GET /MyShop/wp-json/wc/v3/wc_paypal/webhooks
+2026-03-09T20:39:22+00:00 DEBUG #8530 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2026-03-09T20:39:24+00:00 DEBUG #1543 - [New Request] POST /MyShop/wp-json/wc/v3/wc_paypal/login_link
+2026-03-09T20:39:24+00:00 DEBUG #1543 - Loaded onboarding URL from cache: production-express_checkout-
+2026-03-09T20:39:24+00:00 INFO #1543 - Using cached onboarding URL for: production-express_checkout-
